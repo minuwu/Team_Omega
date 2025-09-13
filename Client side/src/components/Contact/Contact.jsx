@@ -1,5 +1,4 @@
 
-import React from "react";
 import { Slide, Zoom } from "react-awesome-reveal";
 import { FaAngleRight } from "react-icons/fa";
 
